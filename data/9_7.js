@@ -1,0 +1,15 @@
+var json_9_7 = {
+"type": "FeatureCollection",
+"name": "9_7",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": "1", "full_id": "w719263100", "osm_id": "719263100", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1819442, -8.4452682 ], [ 114.1821026, -8.4453337 ], [ 114.1820616, -8.4454308 ], [ 114.1819814, -8.4453976 ], [ 114.1819697, -8.4454254 ], [ 114.1818914, -8.4453931 ], [ 114.1819032, -8.4453653 ], [ 114.1819442, -8.4452682 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "2", "full_id": "w719263101", "osm_id": "719263101", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1816485, -8.4456483 ], [ 114.1817405, -8.4456863 ], [ 114.1817126, -8.4457522 ], [ 114.1818497, -8.4458088 ], [ 114.1818016, -8.4459225 ], [ 114.1815726, -8.4458278 ], [ 114.1816485, -8.4456483 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "3", "full_id": "w719263353", "osm_id": "719263353", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1813347, -8.4439569 ], [ 114.1817399, -8.4441245 ], [ 114.1817008, -8.4442169 ], [ 114.1812956, -8.4440494 ], [ 114.1813347, -8.4439569 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "4", "full_id": "w719263354", "osm_id": "719263354", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1818134, -8.4440027 ], [ 114.1819205, -8.444047 ], [ 114.1818295, -8.4442621 ], [ 114.1817225, -8.4442178 ], [ 114.1818134, -8.4440027 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "5", "full_id": "w719263369", "osm_id": "719263369", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1817819, -8.4452629 ], [ 114.1819001, -8.4453118 ], [ 114.1818711, -8.4453803 ], [ 114.181753, -8.4453315 ], [ 114.1817819, -8.4452629 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "6", "full_id": "w719263378", "osm_id": "719263378", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1819234, -8.4456523 ], [ 114.1820373, -8.4456994 ], [ 114.1820079, -8.445769 ], [ 114.181894, -8.4457219 ], [ 114.1819234, -8.4456523 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "7", "full_id": "w719263379", "osm_id": "719263379", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1817893, -8.4455727 ], [ 114.1818995, -8.4456183 ], [ 114.1818644, -8.4457014 ], [ 114.1817542, -8.4456558 ], [ 114.1817893, -8.4455727 ] ] ] ] } },
+{ "type": "Feature", "properties": { "fid": "8", "full_id": "w719263380", "osm_id": "719263380", "osm_type": "way", "building": "yes" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 114.1816726, -8.4455011 ], [ 114.1817728, -8.4455425 ], [ 114.1817303, -8.445643 ], [ 114.1816301, -8.4456016 ], [ 114.1816726, -8.4455011 ] ] ] ] } }
+]
+}
